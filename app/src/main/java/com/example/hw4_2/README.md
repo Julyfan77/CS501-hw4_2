@@ -1,0 +1,1 @@
+AI help me to understand the meaning of the requirements, since I am not familiar with lifecircle of an app.
